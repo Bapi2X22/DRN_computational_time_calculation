@@ -19,21 +19,21 @@ process.load('Configuration.StandardSequences.EndOfProcess_cff')
 from Configuration.AlCa.GlobalTag import GlobalTag
 process.GlobalTag = GlobalTag(process.GlobalTag,'auto:run2_mc','')
 
-process.maxEvents = cms.untracked.PSet( input = cms.untracked.int32(10000) )
-process.MessageLogger.cerr.FwkReport.reportEvery = cms.untracked.int32( 10)
+process.maxEvents = cms.untracked.PSet( input = cms.untracked.int32(10000))
+process.MessageLogger.cerr.FwkReport.reportEvery = cms.untracked.int32(20000)
 
-options.register('inputFile',
-                '',  # Default value (empty)
-                VarParsing.VarParsing.multiplicity.singleton,  # Single input
-                 VarParsing.VarParsing.varType.string,  # String type
-                 "Input file for the cmsRun job")
+# options.register('inputFile',
+#                 '',  # Default value (empty)
+#                 VarParsing.VarParsing.multiplicity.singleton,  # Single input
+#                  VarParsing.VarParsing.varType.string,  # String type
+#                  "Input file for the cmsRun job")
 #options.register('outputFile',
 #                 'miniAOD_new.root',
 #                 VarParsing.VarParsing.multiplicity.singleton,
 #                 VarParsing.VarParsing.varType.string,
 #                 "Output file name")
 # Parse command-line arguments
-options.parseArguments()
+# options.parseArguments()
 
 # Validate the input
 #if not options.inputFile:
@@ -49,7 +49,8 @@ process.source = cms.Source("PoolSource",
 #      'root://cms-xrd-global.cern.ch/'+ options.inputFile
     #  'root://cms-xrd-global.cern.ch//store/user/bmarzocc/ECAL_GNN_Regression/FourElectronsGunPt1-500_13TeV-pythia8_RunIISummer20UL18_pfThresTL235_pedTL235_AODSIM/AODSIM/240522_123019/0000/step4_680.root'
     # "file:/eos/user/b/bbapi/Energy_regression/CMSSW_13_3_3/src/four_electron_files/four_electron_run2.root"
-    options.inputFile
+    # options.inputFile
+    'root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root'
 #       'root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DoublePhoton_Pt-5To300-gun/AODSIM/FlatPU0to70EdalIdealGT_EdalIdealGT_106X_upgrade2018_realistic_v11_L1v1_EcalIdealIC-v2/130000/CA62D711-F4ED-3741-AA56-5D344BD955AF.root'
 #       'root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DoublePhoton_Pt-5To300-gun/AODSIM/FlatPU0to70EdalIdealGT_EdalIdealGT_106X_upgrade2018_realistic_v11_L1v1_EcalIdealIC-v2/130000/EFE5A23C-7B5C-CF48-B803-97E404663C12.root'
         # 'root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DoublePhoton_Pt-5To300-gun/AODSIM/FlatPU0to70EdalIdealGT_EdalIdealGT_106X_upgrade2018_realistic_v11_L1v1_EcalIdealIC-v2/280000/D9404076-A6FD-EC48-97F7-7B20A36FCD27.root'    
@@ -220,19 +221,19 @@ process.TritonService.verbose = cms.untracked.bool(True)
 
 process.TFileService = cms.Service("TFileService",
 #     fileName = cms.string('D3'+output),
-     fileName = cms.string('electrom_file_after_DRN.root'),
+     fileName = cms.string('electrom_file_after_DRN_DY.root'),
      closeFileFast = cms.untracked.bool(True)
   )
 
 
-input_string = options.inputFile
+# input_string = options.inputFile
 
-output = os.path.basename(input_string)
+# output = os.path.basename(input_string)
 
 process.output = cms.OutputModule("PoolOutputModule",
                                    splitLevel = cms.untracked.int32(0),
                                    outputCommands = cms.untracked.vstring("keep *"),
-                                   fileName = cms.untracked.string(output)
+                                   fileName = cms.untracked.string('electron_file_DY.root')
                           #      fileName = cms.untracked.string(options.outputFile)
 )
 

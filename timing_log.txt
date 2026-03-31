@@ -1,0 +1,168 @@
+CMSRun Timing Study
+========================================
+========================================
+Iteration 1
+========================================
+GPU 0: Tesla T4 (UUID: GPU-17865718-cad6-95ab-a0a4-9d6888e51a93)
+Started patPhotonsDRN module
+Full Model Config Path: /cvmfs/cms.cern.ch/el9_amd64_gcc12/cms/cmssw/CMSSW_13_3_3/external/el9_amd64_gcc12/data/RecoEgamma/EgammaPhotonProducers/data/models/photonObjectCombined/config.pbtxt
+Started patPhotonsDRN module
+Full Model Config Path: /eos/home-b/bbapi/Energy_regression/CMSSW_13_3_3/src/RecoEgamma/EgammaElectronProducers/data/models/photonObjectCombined/config.pbtxt
+20-Mar-2026 13:00:16 CET  Initiating request to open file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+20-Mar-2026 13:00:21 CET  Successfully opened file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+2026-03-20 13:00:33.775219: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Running EGRegressionModifierDRN.cc
+Running DRNCorrectionProducerT.cc
+Begin processing the 1st record. Run 1, Event 197640015, LumiSection 79057 on stream 0 at 20-Mar-2026 13:00:36.145 CET
+[2026-03-20 13:03:29.675385 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:05:35.018163 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1095] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 13:13:05.198463 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:18:02.370523 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:20:20.983681 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 13:22:45.519324 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:27:32.689063 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:32:31.886004 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:37:31.081082 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:42:23.290819 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:46:48.692999 +0100][Error  ][PostMaster        ] [cms-xrd-transit.cern.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 13:47:16.523109 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 13:52:09.681815 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+20-Mar-2026 13:54:54 CET  Closed file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+
+real	55m0.306s
+user	16m15.613s
+sys	1m7.797s
+User time (sec): 975.613
+Time/event: .097561 sec
+Deleted output files
+========================================
+Iteration 2
+========================================
+GPU 0: Tesla T4 (UUID: GPU-17865718-cad6-95ab-a0a4-9d6888e51a93)
+Started patPhotonsDRN module
+Full Model Config Path: /cvmfs/cms.cern.ch/el9_amd64_gcc12/cms/cmssw/CMSSW_13_3_3/external/el9_amd64_gcc12/data/RecoEgamma/EgammaPhotonProducers/data/models/photonObjectCombined/config.pbtxt
+Started patPhotonsDRN module
+Full Model Config Path: /eos/home-b/bbapi/Energy_regression/CMSSW_13_3_3/src/RecoEgamma/EgammaElectronProducers/data/models/photonObjectCombined/config.pbtxt
+20-Mar-2026 13:55:09 CET  Initiating request to open file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+20-Mar-2026 13:55:13 CET  Successfully opened file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+2026-03-20 13:55:24.789970: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Running EGRegressionModifierDRN.cc
+Running DRNCorrectionProducerT.cc
+Begin processing the 1st record. Run 1, Event 197640015, LumiSection 79057 on stream 0 at 20-Mar-2026 13:55:26.990 CET
+[2026-03-20 13:58:20.578168 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:00:27.908240 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1095] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 14:03:34.752921 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:08:21.884853 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:13:07.050475 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:15:13.928924 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 14:17:58.186888 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+20-Mar-2026 14:39:50 CET  Closed file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+
+real	44m55.277s
+user	16m15.085s
+sys	1m4.407s
+User time (sec): 975.085
+Time/event: .097508 sec
+Deleted output files
+========================================
+Iteration 3
+========================================
+GPU 0: Tesla T4 (UUID: GPU-17865718-cad6-95ab-a0a4-9d6888e51a93)
+Started patPhotonsDRN module
+Full Model Config Path: /cvmfs/cms.cern.ch/el9_amd64_gcc12/cms/cmssw/CMSSW_13_3_3/external/el9_amd64_gcc12/data/RecoEgamma/EgammaPhotonProducers/data/models/photonObjectCombined/config.pbtxt
+Started patPhotonsDRN module
+Full Model Config Path: /eos/home-b/bbapi/Energy_regression/CMSSW_13_3_3/src/RecoEgamma/EgammaElectronProducers/data/models/photonObjectCombined/config.pbtxt
+20-Mar-2026 14:40:09 CET  Initiating request to open file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+20-Mar-2026 14:40:13 CET  Successfully opened file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+2026-03-20 14:40:25.884486: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Running EGRegressionModifierDRN.cc
+Running DRNCorrectionProducerT.cc
+Begin processing the 1st record. Run 1, Event 197640015, LumiSection 79057 on stream 0 at 20-Mar-2026 14:40:29.590 CET
+[2026-03-20 14:43:21.563387 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:45:27.541300 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1095] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 14:48:02.702080 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:52:59.915845 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 14:58:10.072909 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:00:13.464361 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 15:03:22.266988 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:05:48.753322 +0100][Error  ][PostMaster        ] [cms-xrd-transit.cern.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 15:08:13.380834 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:13:02.520493 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:17:28.638029 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:22:32.734328 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:27:11.852896 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+20-Mar-2026 15:29:23 CET  Closed file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+
+real	49m32.619s
+user	16m13.970s
+sys	1m5.244s
+User time (sec): 973.970
+Time/event: .097397 sec
+Deleted output files
+========================================
+Iteration 4
+========================================
+GPU 0: Tesla T4 (UUID: GPU-17865718-cad6-95ab-a0a4-9d6888e51a93)
+Started patPhotonsDRN module
+Full Model Config Path: /cvmfs/cms.cern.ch/el9_amd64_gcc12/cms/cmssw/CMSSW_13_3_3/external/el9_amd64_gcc12/data/RecoEgamma/EgammaPhotonProducers/data/models/photonObjectCombined/config.pbtxt
+Started patPhotonsDRN module
+Full Model Config Path: /eos/home-b/bbapi/Energy_regression/CMSSW_13_3_3/src/RecoEgamma/EgammaElectronProducers/data/models/photonObjectCombined/config.pbtxt
+20-Mar-2026 15:29:37 CET  Initiating request to open file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+20-Mar-2026 15:29:42 CET  Successfully opened file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+2026-03-20 15:29:53.681114: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Running EGRegressionModifierDRN.cc
+Running DRNCorrectionProducerT.cc
+Begin processing the 1st record. Run 1, Event 197640015, LumiSection 79057 on stream 0 at 20-Mar-2026 15:29:56.895 CET
+[2026-03-20 15:32:49.038502 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:34:56.519317 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1095] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 15:42:26.187283 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:49:42.426234 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 15:52:05.316228 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 15:56:47.363713 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:01:27.409983 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:06:34.456474 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:07:07.212185 +0100][Error  ][PostMaster        ] [cms-xrd-transit.cern.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+20-Mar-2026 16:07:28 CET  Closed file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+
+real	38m5.643s
+user	15m31.606s
+sys	1m4.595s
+User time (sec): 931.606
+Time/event: .093160 sec
+Deleted output files
+========================================
+Iteration 5
+========================================
+GPU 0: Tesla T4 (UUID: GPU-17865718-cad6-95ab-a0a4-9d6888e51a93)
+Started patPhotonsDRN module
+Full Model Config Path: /cvmfs/cms.cern.ch/el9_amd64_gcc12/cms/cmssw/CMSSW_13_3_3/external/el9_amd64_gcc12/data/RecoEgamma/EgammaPhotonProducers/data/models/photonObjectCombined/config.pbtxt
+Started patPhotonsDRN module
+Full Model Config Path: /eos/home-b/bbapi/Energy_regression/CMSSW_13_3_3/src/RecoEgamma/EgammaElectronProducers/data/models/photonObjectCombined/config.pbtxt
+20-Mar-2026 16:07:42 CET  Initiating request to open file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+20-Mar-2026 16:07:46 CET  Successfully opened file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+2026-03-20 16:07:56.652304: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Running EGRegressionModifierDRN.cc
+Running DRNCorrectionProducerT.cc
+Begin processing the 1st record. Run 1, Event 197640015, LumiSection 79057 on stream 0 at 20-Mar-2026 16:07:59.499 CET
+[2026-03-20 16:10:52.262239 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:13:00.351614 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1095] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 16:18:37.332176 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:23:32.386812 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,+1213xrootd-redic.pi.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:27:46.207985 +0100][Error  ][PostMaster        ] [t3se01.psi.ch:1094] Forcing error on disconnect: [ERROR] Operation interrupted.
+[2026-03-20 16:28:23.432412 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch&triedrc=resel, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:33:22.512929 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:38:16.557533 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+[2026-03-20 16:43:27.628952 +0100][Error  ][XRootD            ] [cms-xrd-global.cern.ch:1094] Unable to get the response to request kXR_open (file: /store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root?tried=+1098cms-xrd-global02.cern.ch,+1213xrootd-redic.pi.infn.it,+1213xrootd-cms-redir-int.cr.cnaf.infn.it,t3se01.psi.ch,cms-xrd-transit.cern.ch&triedrc=resel,enoent, mode: 0460, flags: kXR_open_read kXR_async kXR_retstat )
+20-Mar-2026 16:44:19 CET  Closed file root://cms-xrd-global.cern.ch//store/mc/RunIISummer20UL18RECO/DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8/AODSIM/106X_upgrade2018_realistic_v11_L1v1-v1/260000/687DB1C2-D4D1-5C43-9E52-A9AFCC0459AA.root
+
+real	36m49.970s
+user	15m23.490s
+sys	1m4.371s
+User time (sec): 923.490
+Time/event: .092349 sec
+Keeping output files from final iteration
+========================================
+Final Averages
+========================================
+Average user time: 955.952800 sec
+Average time/event: .095595 sec
